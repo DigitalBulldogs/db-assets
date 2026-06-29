@@ -14,7 +14,7 @@ Also available as a [PDF](brand-guidelines/DB_Brand_Guidelines.pdf).
 
 | Folder | Contents |
 |---|---|
-| `logo/png/` | Primary, white, circle icon, and navbar logos (PNG, transparent) |
+| `logo/png/` | Primary, white, circle icon, navbar, and legacy horizontal logos |
 | `logo/favicons/` | Full favicon + app-icon set + manifest |
 | `logo/print/` | Print / embroidery logo (PDF) |
 | `fonts/` | HeadlineNEWS display font — **logo / wordmark only, never UI** |
@@ -28,11 +28,12 @@ Example — primary logo:
 
 The full URL list for every asset is in the **Voice, Stats & Assets** section of the [brand guidelines](https://digitalbulldogs.github.io/db-assets/brand-guidelines/).
 
-## Logo usage (quick reference)
+## Logo usage
 
-- **Default:** `db-logo-primary.png` (full color) — use in all contexts.
-- **White logo** (`db-logo-white.png`): only on navy / dark backgrounds.
-- Never place the logo on orange backgrounds. Never stretch, recolor, or add effects.
+Full logo rules (which variant on which background, clear space, sizing) are in the
+[brand guidelines](https://digitalbulldogs.github.io/db-assets/brand-guidelines/).
+
+Always-true basics: never place the logo on orange backgrounds; never stretch, recolor, rotate, or add effects.
 
 ---
 
