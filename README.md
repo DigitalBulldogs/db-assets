@@ -1,0 +1,39 @@
+# Digital Bulldogs — Brand Assets
+
+Logos, favicons, fonts, and the full brand guidelines for Digital Bulldogs.
+This is the single home for everything needed to build on-brand.
+
+## 📖 Brand Guidelines
+
+**[View the full brand guidelines →](https://digitalbulldogs.github.io/db-assets/brand-guidelines/)**
+
+Colors, typography, layout, components, voice, print rules.
+Also available as a [PDF](brand-guidelines/DB_Brand_Guidelines.pdf).
+
+## 🎨 Assets
+
+| Folder | Contents |
+|---|---|
+| `logo/png/` | Primary, white, circle icon, and navbar logos (PNG, transparent) |
+| `logo/favicons/` | Full favicon + app-icon set + manifest |
+| `logo/print/` | Print / embroidery logo (PDF) |
+| `fonts/` | HeadlineNEWS display font — **logo / wordmark only, never UI** |
+
+### Direct file access
+
+**Base raw URL:** `https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/`
+
+Example — primary logo:
+`https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-primary.png`
+
+The full URL list for every asset is in the **Voice, Stats & Assets** section of the [brand guidelines](https://digitalbulldogs.github.io/db-assets/brand-guidelines/).
+
+## Logo usage (quick reference)
+
+- **Default:** `db-logo-primary.png` (full color) — use in all contexts.
+- **White logo** (`db-logo-white.png`): only on navy / dark backgrounds.
+- Never place the logo on orange backgrounds. Never stretch, recolor, or add effects.
+
+---
+
+© Digital Bulldogs · [digitalbulldogs.com](https://www.digitalbulldogs.com)
