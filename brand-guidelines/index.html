@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Digital Bulldogs Brand Guidelines v4.8</title>
-<meta name="description" content="Digital Bulldogs brand guidelines: colors, typography, layout, components, design rules, print rules, voice, and assets. Version 4.8, June 26, 2026.">
+<title>Digital Bulldogs Brand Guidelines v5.6</title>
+<meta name="description" content="Digital Bulldogs brand guidelines: colors, typography, layout, components, design rules, print rules, voice, and assets. Version 5.6, November 23, 2026.">
 <link rel="icon" href="https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/favicons/favicon-32x32.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=League+Spartan:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
     --navy: hsl(216, 95%, 17%);
@@ -169,6 +169,13 @@
   /* ====== TYPE SPECIMENS ====== */
   .type-row { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: center; padding: 16px 0; border-bottom: 1px solid hsl(216, 40%, 95%); break-inside: avoid; }
   .type-row:last-child { border-bottom: none; }
+  .ls { font-family: "League Spartan", "Inter", sans-serif; font-feature-settings: normal; }
+  .card-bands { border-radius: 10px; overflow: hidden; max-width: 520px; break-inside: avoid; margin: 6px 0 14px; }
+  .card-band { color: #fff; text-align: center; padding: 14px 12px; white-space: nowrap; }
+  .card-band span { display: inline-block; transform: scaleX(1.08); }
+  .card-band.blue { background: var(--brand-blue); font-weight: 500; font-size: 19px; letter-spacing: 0.0085em; }
+  .card-band.orange { background: var(--brand-orange); font-weight: 400; font-size: 17px; letter-spacing: 0.025em; }
+  @media (max-width: 480px) { .card-band.blue { font-size: 15px; } .card-band.orange { font-size: 14px; } }
   @media (max-width: 700px) { .type-row { grid-template-columns: 1fr; gap: 6px; } }
   .type-meta .t-name { font-weight: 700; font-size: 14px; color: var(--navy); }
   .type-meta .t-spec { font-family: var(--mono); font-size: 12px; color: var(--muted); }
@@ -303,7 +310,7 @@
     <div class="nav-divider"></div>
     <div>
       <div class="nav-eyebrow">Brand Guidelines</div>
-      <div class="nav-title">Single Source of Truth &middot; v4.8</div>
+      <div class="nav-title">Single Source of Truth &middot; v5.6</div>
     </div>
   </div>
 </header>
@@ -318,8 +325,8 @@
     <h1>Digital Bulldogs Brand Guidelines</h1>
     <p class="purpose">The single source of truth for anyone building on-brand for Digital Bulldogs: colors, typography, layout, components, design rules, print, and voice. Written for agencies, vendors, and contractors producing client-facing work.</p>
     <div class="meta-pills">
-      <span class="pill"><span class="dot">&#9679;</span> Version v4.8</span>
-      <span class="pill"><span class="dot">&#9679;</span> June 26, 2026</span>
+      <span class="pill"><span class="dot">&#9679;</span> Version v5.6</span>
+      <span class="pill"><span class="dot">&#9679;</span> November 23, 2026</span>
       <span class="pill"><span class="dot">&#10003;</span> This document follows its own rules</span>
     </div>
   </div>
@@ -337,7 +344,6 @@
       <a href="#design-rules"><span class="toc-num">06</span> 23 General Design Rules</a>
       <a href="#print-pdf"><span class="toc-num">07</span> Print / PDF Rules</a>
       <a href="#voice-assets"><span class="toc-num">08</span> Voice, Stats &amp; Assets</a>
-      <a href="#decision-changelog"><span class="toc-num">09</span> Decision Log &amp; Changelog</a>
     </div>
   </nav>
 </div>
@@ -355,11 +361,11 @@
     <div class="hard-rules-grid">
       <div class="hard-rule">
         <div class="hr-title"><span class="no">&#10007;</span> Green is NEVER decorative.</div>
-        Green is not a DB brand color: never use it for branding, accents, or decoration (<code>#22C55E</code> explicitly excluded, see the Decision Log). Documented FUNCTIONAL exceptions only: (1) score-state full-pass green (<code>sev-pass-fg</code>/<code>sev-pass-bg</code>), (2) green-column data text inside the Highlight gradient (<code>hsl(142, 75%, 70%)</code>), (3) Audience ROI Calculator Best Case column (documented deviation).
+        Green is not a DB brand color: never use it for branding, accents, or decoration (<code>#22C55E</code> explicitly excluded). Documented FUNCTIONAL exceptions only: (1) score-state full-pass green (<code>sev-pass-fg</code>/<code>sev-pass-bg</code>), (2) green-column data text inside the Highlight gradient (<code>hsl(142, 75%, 70%)</code>), (3) Audience ROI Calculator Best Case column (documented deviation).
       </div>
       <div class="hard-rule">
-        <div class="hr-title">Font: Inter only.</div>
-        Weights 400 / 500 / 600 / 700 / 800 / 900. HeadlineNEWS is <strong>logo and wordmark only</strong>: never UI, never documents.
+        <div class="hr-title">Fonts: three, each in its own lane.</div>
+        <strong>Inter</strong> for all web, UI and documents (weights 400 / 500 / 600 / 700 / 800 / 900). <strong>HeadlineNEWS</strong> is logo and wordmark only: never UI, never documents. <strong>League Spartan</strong> is the secondary / tagline font for print collateral only: never UI.
       </div>
       <div class="hard-rule">
         <div class="hr-title">Navbar is always white.</div>
@@ -391,11 +397,11 @@
       </div>
       <div class="hard-rule">
         <div class="hr-title">Client-facing PDF docs: logo top-left.</div>
-        Any PDF that may reach a client/partner carries the <strong>white-background</strong> color lockup (<code>db-logo-horizontal-legacy.jpg</code>) top-left, left-justified, brand colors, and NO browser print header/footer. Never use <code>db-logo-primary.png</code> on a white page: it has an opaque black background. Full method: Print / PDF &rarr; Method C.
+        Any PDF that may reach a client/partner carries the <strong>white-background</strong> color lockup (<code>db-logo-horizontal-legacy.jpg</code>) top-left, left-justified, brand colors, and NO browser print header/footer. Full method: Print / PDF &rarr; Method C.
       </div>
       <div class="hard-rule">
         <div class="hr-title">These guidelines are canonical.</div>
-        This document reflects the canonical local brand source (v4.8). The former Notion brand page is deprecated and frozen at v4.5: do not build from it.
+        This document reflects the canonical local brand source (v5.6). The former Notion brand page is deprecated and frozen at v4.5: do not build from it.
       </div>
     </div>
   </div>
@@ -528,7 +534,7 @@
         <li>Navy (dark) is for full-width headers and footers. Use the lighter Navy gradient for cards and call-out panels.</li>
         <li>White sections use navy headings and orange accents.</li>
         <li>Never use orange text on white backgrounds for body copy (accessibility).</li>
-        <li>Green is NOT a DB brand color: never decorative, never branding (<code>#22C55E</code> explicitly excluded, see the Decision Log). Documented FUNCTIONAL exceptions only: score-state full-pass green (above), green-column data text in the Highlight gradient (below), and the Audience ROI Calculator Best Case column (documented deviation).</li>
+        <li>Green is NOT a DB brand color: never decorative, never branding (<code>#22C55E</code> explicitly excluded). Documented FUNCTIONAL exceptions only: score-state full-pass green (above), green-column data text in the Highlight gradient (below), and the Audience ROI Calculator Best Case column (documented deviation).</li>
         <li><strong>Navy frames, Orange acts.</strong> Orange is content (numbers, CTAs, icons, live data). Navy is frame (accents, borders, pills, number indices, top stripes, section structure). Never stack matching hues: if the content inside a tile is orange, the frame should be navy, and vice versa. Rationale: stacking orange-on-orange-on-orange (e.g. orange number + orange icon + orange top bar in the same tile) collapses visual hierarchy. Use contrast between frame and content to create rhythm.</li>
       </ul>
     </div>
@@ -587,7 +593,7 @@
     <div class="sec-head">
       <div class="sec-eyebrow">03 &middot; Type</div>
       <h2>Typography</h2>
-      <p class="sub">One typeface, used with conviction. Every weight below is rendered in its actual style so you can see the scale, not just read about it.</p>
+      <p class="sub">Inter carries every screen and document. HeadlineNEWS lives in the logo. League Spartan sets taglines on print collateral. Every weight below is rendered in its actual style so you can see it, not just read about it.</p>
     </div>
 
     <div class="card">
@@ -599,6 +605,54 @@
         <li><strong>Headings:</strong> <code>letter-spacing: -0.02em; text-wrap: balance;</code></li>
         <li><strong>Body:</strong> <code>text-wrap: pretty;</code></li>
       </ul>
+    </div>
+
+    <div class="card">
+      <h3 class="block-title">Brand Fonts: Three Lanes</h3>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th style="width: 190px;">Role</th><th style="width: 170px;">Font</th><th>Use for</th><th style="width: 170px;">Never</th></tr></thead>
+          <tbody>
+            <tr><td>Web / UI and documents</td><td><strong>Inter</strong></td><td>Every screen, tool, page and PDF document</td><td>&nbsp;</td></tr>
+            <tr><td>Headline / logo</td><td><strong>HeadlineNEWS</strong></td><td>Logo and wordmark only</td><td>UI, documents</td></tr>
+            <tr><td>Secondary / tagline</td><td><strong class="ls" style="font-weight: 500;">League Spartan</strong></td><td>Business card taglines, small supporting text, print collateral</td><td>UI, web pages, tools</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 class="block-title">Secondary / Tagline Font: League Spartan</h3>
+      <ul class="spec">
+        <li><strong>Weights:</strong> Medium (500) for taglines on brand blue; Regular (400) for small supporting lines on brand orange.</li>
+        <li><strong>Source:</strong> Google Fonts, SIL Open Font License 1.1. Free for commercial and print use.</li>
+        <li><strong>File:</strong> <code>fonts/league-spartan/LeagueSpartan-VariableFont_wght.ttf</code> in this repo (variable font, weights 100 to 900), with its license <code>OFL.txt</code> alongside it.</li>
+        <li><strong>Use for:</strong> business card taglines, small supporting text, print collateral. Anything on a screen stays Inter.</li>
+      </ul>
+      <div class="type-row">
+        <div class="type-meta"><div class="t-name">Tagline on brand blue</div><div class="t-spec">League Spartan &middot; 500 (Medium)</div></div>
+        <div class="ls" style="font-size: 26px; font-weight: 500; color: var(--navy);">Data | Deliverability | Engagement</div>
+      </div>
+      <div class="type-row">
+        <div class="type-meta"><div class="t-name">Supporting line on brand orange</div><div class="t-spec">League Spartan &middot; 400 (Regular)</div></div>
+        <div class="ls" style="font-size: 22px; font-weight: 400; color: var(--navy);">We Help Companies Inbox Gmail</div>
+      </div>
+
+      <h4 class="minor-title">Business card spec (as printed)</h4>
+      <div class="card-bands" aria-label="Business card tagline bands, enlarged for screen">
+        <div class="card-band blue ls"><span>Data | Deliverability | Engagement</span></div>
+        <div class="card-band orange ls"><span>We Help Companies Inbox Gmail</span></div>
+      </div>
+      <div class="tbl-wrap">
+        <table class="tbl">
+          <thead><tr><th>Line</th><th>Weight</th><th>Size</th><th>Tracking</th><th>Horizontal scale</th><th>Color</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Data | Deliverability | Engagement</strong> (blue band)</td><td>Medium 500</td><td>Cap height about 5.0 pt</td><td>+17 (units per 2000 em)</td><td>108%</td><td>White</td></tr>
+            <tr><td><strong>We Help Companies Inbox Gmail</strong> (orange band, centered in the visible orange area)</td><td>Regular 400</td><td>About 6.4 pt</td><td>+25 (per 1000 em)</td><td>108%</td><td>White</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size: 13px; color: var(--muted); margin-top: 8px;">The bands above are enlarged for screen. Print from the values in the table.</p>
     </div>
 
     <div class="card">
@@ -688,9 +742,9 @@
         </div>
       </div>
       <ul class="spec">
-        <li><strong>Important — repo PNG background reality (verified 2026-06-26):</strong> <code>db-logo-primary.png</code> and <code>db-logo-white.png</code> are <strong>opaque black-background</strong> files, NOT transparent: they render as a black box on a white page. (TODO: re-export true-transparent versions to db-assets.)</li>
+        <li><strong>Logo PNGs are transparent.</strong> <code>db-logo-primary.png</code>, <code>db-logo-white.png</code> and <code>db-icon-circle.png</code> are true transparent knockouts (2026 artwork). Vector masters live in <code>logo/svg/</code>: prefer them for anything new.</li>
         <li><strong>On white / light backgrounds:</strong> use a white-background asset: <code>db-logo-horizontal-legacy.jpg</code> (color horizontal lockup) or <code>db-icon-circle.png</code> (color icon).</li>
-        <li><strong>On navy / dark backgrounds:</strong> use <code>db-logo-white.png</code> (white logo; its black background blends into dark surfaces).</li>
+        <li><strong>On navy / dark backgrounds:</strong> use <code>db-logo-white.png</code> (white footer lockup, transparent: reads on navy <em>and</em> black).</li>
         <li><strong>Client-facing PDFs:</strong> logo top-left, left-justified, white-background lockup. See Print / PDF &rarr; Method C.</li>
         <li><strong>Confirmed working navbar logo (live site source):</strong> <code>https://digitalbulldogs.com/assets/db-logo-QkhBqHd7.png</code>, also stored in GitHub as <code>db-logo-navbar.png</code>.</li>
         <li><strong>GitHub navbar logo URL:</strong> <code>https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-navbar.png</code></li>
@@ -728,7 +782,7 @@
       <h4 class="minor-title">Responsive Breakpoints</h4>
       <ul class="spec">
         <li>Mobile-first approach throughout</li>
-        <li>Hamburger nav active up to <code>lg</code> (1024px)</li>
+        <li>Hamburger nav: 900px on shipped DB pages; React tools use <code>md</code> (768px). Match the stack you are in.</li>
         <li>Hero grid: single column mobile, <code>lg:grid-cols-2</code> desktop</li>
         <li>Metric cards: stack vertically on mobile with reduced font sizes</li>
         <li>Long numbers: <code>whitespace-nowrap</code> or <code>break-all</code></li>
@@ -1148,9 +1202,9 @@ pdf.save(getFilename());</code></pre>
       <p style="margin-bottom: 8px; font-size: 14.5px;"><strong>Use when:</strong> generating a PDF <em>document</em> from content (onboarding guides, SOPs, reference sheets, one-pagers) that may be sent to a client or partner: not a print of a live tool screen (that is Method A / B).</p>
       <h4 class="minor-title">Brand requirements (anything that may reach a client)</h4>
       <ul class="spec">
-        <li><strong>DB logo, top-left of page 1, left-justified.</strong> Use a <strong>white-background color lockup</strong>: <code>db-logo-horizontal-legacy.jpg</code> (color on white) for the full lockup, or <code>db-icon-circle.png</code> for a compact mark. ~170px wide. <strong>Do NOT use <code>db-logo-primary.png</code> or <code>db-logo-white.png</code> on a white page</strong>: despite the old "transparent" label, those repo files have an opaque black background and render as a black box (verified 2026-06-26). In ReportLab, set the Image <code>hAlign='LEFT'</code> (it centers by default).</li>
+        <li><strong>DB logo, top-left of page 1, left-justified.</strong> Use a <strong>white-background color lockup</strong>: <code>db-logo-horizontal-legacy.jpg</code> (color on white) for the full lockup, or <code>db-icon-circle.png</code> for a compact mark. ~170px wide. In ReportLab, set the Image <code>hAlign='LEFT'</code> (it centers by default).</li>
         <li><strong>Navy headings, orange accent / rule, white page.</strong> Navy <code>#022355</code>, Orange <code>#F4781F</code>. Navy frames, orange acts. Inter where it can be embedded; a clean grotesque fallback (e.g. Helvetica) is acceptable for internal / dev handoffs: flag the substitution.</li>
-        <li><strong>Letterhead treatment (branded stationery):</strong> small logo top-left + a tagline opposite it (e.g. <code>DATA &middot; DELIVERY &middot; ENGAGEMENT</code>, navy, right-aligned), a <strong>full-width navy rule</strong> directly beneath the header, then the doc title (orange eyebrow &rarr; navy H1 &rarr; muted subtitle). Add a thin <strong>footer on every page</strong>: <code>Digital Bulldogs &middot; digitalbulldogs.com</code> left, <code>Page N</code> right, above a hairline rule (ReportLab <code>onPage</code> callback).</li>
+        <li><strong>Letterhead treatment (branded stationery):</strong> small logo top-left + a tagline opposite it (e.g. <code>DATA &middot; DELIVERABILITY &middot; ENGAGEMENT</code>, navy, right-aligned; DELIVERABILITY is the current term, DELIVERY is retired), a <strong>full-width navy rule</strong> directly beneath the header, then the doc title (orange eyebrow &rarr; navy H1 &rarr; muted subtitle). Add a thin <strong>footer on every page</strong>: <code>Digital Bulldogs &middot; digitalbulldogs.com</code> left, <code>Page N</code> right, above a hairline rule (ReportLab <code>onPage</code> callback).</li>
         <li><strong>NO browser print header / footer.</strong> Never ship a doc PDF with the date / URL / title stamp Chrome / Edge inject in the margins. <code>--print-to-pdf-no-header</code> is deprecated and ignored in current Edge: do not rely on it.</li>
       </ul>
       <div class="callout"><strong>Flush-geometry trap (right-aligned tagline vs. the rule):</strong> never make the tagline cell and the navy rule the <em>same width with zero tolerance.</em> Right-aligned <strong>bold</strong> text overflows its cell box to the right: the painted glyph ink runs several pt past the computed edge, so a pixel-flush tagline paints its last letter <em>past</em> the rule end and reads as sloppy. Give <strong>only the tagline cell</strong> a small <strong>empirically-sized</strong> right inset (ReportLab <code>("RIGHTPADDING",(1,0),(1,0),N)</code>) so its ink lands a few pt <em>inside</em> the rule end. Size <code>N</code> by measuring, not geometry: the reference build (8pt Helvetica-Bold tagline, 511.2pt rule) needed <strong>~15pt</strong>, not the 3pt a flush-geometry guess suggested.</div>
@@ -1274,15 +1328,19 @@ pdf.save(getFilename());</code></pre>
       <p style="font-size: 14.5px; margin-bottom: 12px;"><strong>Base raw URL:</strong> <code>https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/</code></p>
 
       <h4 class="minor-title">Logo PNGs</h4>
-      <div class="callout"><strong>Background reality (verified 2026-06-26 by pixel inspection):</strong> the repo's <code>db-logo-primary.png</code> and <code>db-logo-white.png</code> are opaque <strong>black-background</strong> files, NOT transparent: they black-box on a white page. For light / white surfaces use <code>db-logo-horizontal-legacy.jpg</code> or <code>db-icon-circle.png</code>. (TODO: re-export true-transparent primary / white PNGs.)</div>
+      <div class="callout"><strong>2026 artwork, transparent.</strong> Every logo file was refreshed to the 2026 lockup with filenames unchanged, so existing links still work. The PNGs are true transparent knockouts, rendered from the vector masters in <code>logo/svg/</code>. Prefer the SVG for anything new.</div>
       <div class="tbl-wrap">
         <table class="tbl">
           <thead><tr><th style="width: 200px;">Asset</th><th style="width: 240px;">Variant / background</th><th>Raw URL</th></tr></thead>
           <tbody>
-            <tr><td class="mono">db-logo-primary.png</td><td>Full-color horizontal lockup, <strong>opaque black background</strong> (not transparent)</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-primary.png</td></tr>
-            <tr><td class="mono">db-logo-white.png</td><td>White horizontal logo, <strong>opaque black background</strong> (for dark / navy contexts)</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-white.png</td></tr>
-            <tr><td class="mono">db-icon-circle.png</td><td>Color circle icon only, <strong>white background</strong></td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-icon-circle.png</td></tr>
-            <tr><td class="mono">db-logo-horizontal-legacy.jpg</td><td>Color horizontal lockup, <strong>white background</strong> &mdash; use on white-page docs / PDFs</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-horizontal-legacy.jpg</td></tr>
+            <tr><td class="mono">db-logo-navbar.svg</td><td><strong>Vector master</strong>: full-color lockup, transparent. Prefer this.</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/svg/db-logo-navbar.svg</td></tr>
+            <tr><td class="mono">db-logo-white.svg</td><td><strong>Vector master</strong>: white footer lockup, transparent. For dark surfaces.</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/svg/db-logo-white.svg</td></tr>
+            <tr><td class="mono">db-icon-circle.svg</td><td><strong>Vector master</strong>: circle emblem, transparent.</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/svg/db-icon-circle.svg</td></tr>
+            <tr><td class="mono">db-logo-navbar.png</td><td>Full-color lockup, <strong>transparent</strong>, 1800&times;744</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-navbar.png</td></tr>
+            <tr><td class="mono">db-logo-primary.png</td><td>Same art as db-logo-navbar.png, <strong>transparent</strong></td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-primary.png</td></tr>
+            <tr><td class="mono">db-logo-white.png</td><td>White footer lockup, <strong>transparent</strong>, 2000&times;883: reads on navy and black</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-white.png</td></tr>
+            <tr><td class="mono">db-icon-circle.png</td><td>Circle emblem only, <strong>transparent</strong>, 512&times;512</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-icon-circle.png</td></tr>
+            <tr><td class="mono">db-logo-horizontal-legacy.jpg</td><td>Color horizontal lockup, <strong>white background</strong>: use on white-page docs / PDFs</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-horizontal-legacy.jpg</td></tr>
           </tbody>
         </table>
       </div>
@@ -1310,7 +1368,9 @@ pdf.save(getFilename());</code></pre>
         <table class="tbl">
           <thead><tr><th style="width: 240px;">Asset</th><th>Raw URL</th></tr></thead>
           <tbody>
-            <tr><td class="mono">HeadlineNEWS.ttf</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/fonts/HeadlineNEWS.ttf</td></tr>
+            <tr><td class="mono">HeadlineNEWS.ttf (logo / wordmark only)</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/fonts/HeadlineNEWS.ttf</td></tr>
+            <tr><td class="mono">LeagueSpartan-VariableFont_wght.ttf (secondary / tagline, print)</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/fonts/league-spartan/LeagueSpartan-VariableFont_wght.ttf</td></tr>
+            <tr><td class="mono">OFL.txt (League Spartan license, SIL OFL 1.1)</td><td class="url">https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/fonts/league-spartan/OFL.txt</td></tr>
           </tbody>
         </table>
       </div>
@@ -1341,73 +1401,6 @@ pdf.save(getFilename());</code></pre>
   </div>
 </section>
 
-<!-- ============ 10. DECISION LOG & CHANGELOG ============ -->
-<section id="decision-changelog">
-  <div class="wrap">
-    <div class="sec-head">
-      <div class="sec-eyebrow">09 &middot; History</div>
-      <h2>Decision Log &amp; Changelog</h2>
-      <p class="sub">Brand decisions and full version history. Per house rule, the changelog lives at the very bottom: the content the reader came for is first, version history is reference material.</p>
-    </div>
-
-    <div class="card">
-      <h3 class="block-title">Decision Log</h3>
-      <p style="font-size: 14.5px; margin-bottom: 10px;">Carried over from the deprecated Notion page's Contradiction Log so the decisions survive the migration. Future brand decisions are added here.</p>
-      <div class="tbl-wrap">
-        <table class="tbl">
-          <thead><tr><th>Decision</th><th>Options considered</th><th>Chosen</th><th>Reason</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>Heading font</td>
-              <td>HeadlineNEWS (TTF) vs Inter 800-900</td>
-              <td><strong>Inter</strong></td>
-              <td>Lovable export confirms Inter is the only site font; HeadlineNEWS is logo / wordmark only</td>
-            </tr>
-            <tr>
-              <td>Green accent color</td>
-              <td>Include <code>#22C55E</code> vs exclude</td>
-              <td><strong>Exclude</strong></td>
-              <td>Not in the Lovable token set; not a DB brand color. Functional greens (score-state full pass, Highlight-gradient green-column data, ROI Best Case column) are separate documented exceptions, see the Colors section</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-
-    <div class="card">
-      <h3 class="block-title">Changelog</h3>
-      <div class="tbl-wrap">
-        <table class="tbl" style="font-size: 13px;">
-          <thead><tr><th style="width: 80px;">Version</th><th style="width: 150px;">Date</th><th>What Changed</th></tr></thead>
-          <tbody>
-            <tr><td><strong>v4.8</strong></td><td>June 26, 2026</td><td>Hardened <strong>Method C</strong> letterhead guidance after the onboarding-PDF tagline overshoot. (1) <strong>Flush-geometry trap:</strong> never make the right-aligned tagline cell and the navy header rule the same width with zero tolerance: bold right-aligned text overflows its cell, painting the last letter past the rule end. Give only the tagline cell a small <strong>empirically-sized</strong> right inset (~15pt in the reference build, not the 3pt a geometry guess suggested). (2) <strong>Verify by pixel-measurement, not eyeball:</strong> render at scale &ge;5 and compare ink edges: low-DPI eyeballing hid a 9pt overshoot that shipped twice. <em>(2026-06-29: this shareable doc regenerated to v4.8 and published to GitHub Pages at digitalbulldogs.github.io/db-assets/brand-guidelines/.)</em></td></tr>
-            <tr><td><strong>v4.7</strong></td><td>June 26, 2026</td><td>Added <strong>Method C: Document-style PDFs (client-facing handouts)</strong> plus a matching top-level hard rule. Client-facing PDF documents carry the <strong>white-background</strong> color lockup (<code>db-logo-horizontal-legacy.jpg</code>, left-justified) top-left, brand colors (navy <code>#022355</code> / orange <code>#F4781F</code>), and <strong>no browser print header / footer</strong> (<code>--print-to-pdf-no-header</code> is deprecated / ignored in current Edge). Build via <strong>ReportLab + Pillow</strong> or headless <strong>CDP <code>Page.printToPDF</code></strong> with <code>displayHeaderFooter:false</code>; verify the page-1 logo with <code>pypdfium2</code>. <strong>Corrected the Logo PNGs table:</strong> <code>db-logo-primary.png</code> and <code>db-logo-white.png</code> are opaque <strong>black-background</strong> files (NOT transparent as previously labeled): they black-box on white pages; white surfaces use the white-bg legacy lockup or icon-circle.</td></tr>
-            <tr><td><strong>v4.6</strong></td><td>June 12, 2026</td><td><strong>MIGRATION: the local skill became the single source of truth; the Notion page deprecated and frozen at v4.5.</strong> Contradictions fixed from the migration audit: stale <code>h-8</code> navbar logo line retired (62px is current, from v3.4); logo-link headline rule reworded to match the internal-<code>/</code> vs public-site split (the absolute "MUST link to digitalbulldogs.com" wording contradicted its own sub-bullets); container padding aligned to <code>px-4 md:px-6 lg:px-10</code> (GDR #17); Configure Package card title no longer claims to be the 16px Section Title token (it is a compact 11px/900 variant); green rule rewritten as never-decorative with three documented functional exceptions (<code>#22C55E</code> stays excluded); file-count and rule-count references corrected (7 topic files, 23 General Design Rules); fake <code>http://digitalbulldogs.com</code> autolink fixed in layout-core. Formally adopted the local-only additions that Notion never received: GDR #23 (Variant Switcher) and the ROI Best Case green exception. Added the Decision Log section (carried from Notion's Contradiction Log). Built shareable HTML + PDF export at <code>OneDrive\Documents\Claude\Projects\DB-Brand-Guidelines\</code>.</td></tr>
-            <tr><td><strong>v4.5</strong></td><td>April 22, 2026</td><td>Added from <code>/audit</code> report redesign session (v2.12.0). <strong>Score-State Color System</strong>: red / orange / green driven by earned-vs-possible, distinct from the severity palette; denominator rule (color the earned number, mute <code>/possible</code>). General Design Rules #18&ndash;22: urgency-first sort (fails &rarr; partials &rarr; passes, left-to-right), tier-aware content ordering (critical leads with fails, healthy leads with wins), sentence-per-line verdict copy, Nutshell + Detailed fix pattern (two visible tiers, no accordions), report date in the eyebrow (not the footer). Added the <strong>Report Page Structure</strong> section: canonical section order for scored reports with shared label-column grammar and add-then-subtract editing discipline. Voice and Tone: diagnosis-then-instruction rule. Icons: analogy anchoring rule (attach icons to metaphor cards: passport / seal / shield for SPF / DKIM / DMARC).</td></tr>
-            <tr><td><strong>v4.4</strong></td><td>April 22, 2026</td><td>Added the <strong>Navy frames, Orange acts</strong> color rule: don't stack matching hues, use frame / content contrast. Added General Design Rules #14&ndash;17: tag+description fixed tag columns (~150px), form card gap rhythm (14px unified), trust lines as navy pills (not plain muted text), navbar &amp; page content share the same <code>max-w-[1200px]</code> left edge. Added the <strong>Honesty over privacy theatre</strong> voice rule (state what the tool does, not doesn't). Added the <strong>Client-Facing Tool Hero Pattern</strong>: navy hero band + navbar-right trust badges + numbered navy proof badges + navy top-accent stat tiles + navy trust pill. All derived from the <code>/audit</code> hero redesign session.</td></tr>
-            <tr><td><strong>v4.3</strong></td><td>April 15, 2026</td><td>Added 3 General Design Rules (#11-13): controls belong with their data, no space-between on uneven cards, explainers must be dynamic. Added the Print/PDF Troubleshooting Checklist (6-step diagnostic for blank pages, gray fills, clipped columns). Updated to v4.3.</td></tr>
-            <tr><td><strong>v4.2</strong></td><td>April 15, 2026</td><td>Added the Highlight gradient (brand-blue) for slider bars and punchline rows: lighter than navy, with readable text color specs per column type. Updated the Method A print reference block: added the <code>min-height: 100vh</code> kill rule (body + app wrappers with <code>!important</code> and full specificity match), flex-to-block rule, and an explanation of the blank-first-page root cause. The previous print block omitted these and produced blank first pages.</td></tr>
-            <tr><td><strong>v4.1</strong></td><td>April 14, 2026</td><td>Added the General Design Rules section (10 rules): right-side alignment, totals grid width constraints, label / input breathing room, matched panel heights, no-wrap labels, spelled-out labels, input grouping by purpose, build-to-punchline, layout stability on toggle, prominent section titles. Derived from the Audience ROI Calculator design session.</td></tr>
-            <tr><td><strong>v4.0</strong></td><td>April 14, 2026</td><td>Lock Button spec replaced with the Nav Actions Group pattern: Lock + Export PDF stacked vertically in the navbar (flex-direction: column, gap 6px). Both ghost buttons with a shared base style, different hover colors (red for Lock, orange for Export). Hidden entirely for print. Reference: Plan Calculator and Audience ROI Calculator navbars.</td></tr>
-            <tr><td><strong>v3.9</strong></td><td>April 14, 2026</td><td>Totals row pattern corrected to a 3-column CSS grid (<code>1fr 90px 90px</code>): Label | Before (strikethrough) | Final. Before-discount uses <code>visibility: hidden/visible</code> (not <code>display: none</code>) to preserve column space. Matches the pricing calculator COST | W/ DISCOUNT pattern. ROI subtitle updated: "For every $1 invested Custom Audiences potentially returns $X.XX".</td></tr>
-            <tr><td><strong>v3.8</strong></td><td>April 14, 2026</td><td>Added the Totals Breakdown Detail pattern to the Configure Package spec. Conversions/Mo input added to the dynamic linking spec (Spend &harr; ConvRate &harr; Conversions &harr; CPA). Default values updated: ConvRate 0.2%, CPA $100, Conversions 500, AOV $125.</td></tr>
-            <tr><td><strong>v3.7</strong></td><td>April 14, 2026</td><td>Added the Configure Package Input Pattern, ROI Summary Bar Pattern, and Calculator Page Rules from the Audience ROI Calculator build. Logo link rule updated: internal tools link to <code>/</code> (tools index), public pages to digitalbulldogs.com. No hero sections on tool pages. 3-column breakdown grid spec. "You Invest / You Save / Net Gain" framing rule for ROI bars.</td></tr>
-            <tr><td><strong>v3.6</strong></td><td>April 13, 2026</td><td>PDF/Print Rules split into two approved methods. Method A (window.print + @media print) for single-file HTML apps like warmup. Method B (html2canvas + jsPDF via CDN) for bundled React/Vite apps like pricing that need a preview-bar + custom-filename flow. Explicit ban on html2pdf.js: it silently overrides windowWidth and clips the capture, producing blank / striped PDFs.</td></tr>
-            <tr><td><strong>v3.5</strong></td><td>April 10, 2026</td><td>Replaced PDF/Export Patterns with WYSIWYG print rules. Print must look exactly like the screen. Only hide the footer and export button. Force grid layouts to prevent mobile collapse. Added the reference @media print CSS block.</td></tr>
-            <tr><td><strong>v3.4</strong></td><td>April 10, 2026</td><td>Navbar scaled 30%: height 104px, logo 62px, divider 36px, eyebrow 14px/900, title 1.4rem/800, gap 26px. Logo MUST link to digitalbulldogs.com (target="_blank"). Lock button added as a standard navbar component for all PIN-gated internal tools. Updated Logo Rendering Rules.</td></tr>
-            <tr><td><strong>v3.3</strong></td><td>April 7, 2026</td><td>Added from the Seed Pricing Calculator session: Navy Light gradient for cards / panels, Section Title typography tier (1rem/900), Number Formatting rules (commas required in all inputs and displays), Layout Patterns (horizontal form fields, full-width stats grids, centered headers, table row orange border accents). Updated Color Rules and the Eyebrow label spec.</td></tr>
-            <tr><td><strong>v3.2</strong></td><td>April 6, 2026, 5:37 PM ET</td><td>Updated the Logo section and Navbar Component with the confirmed working logo: db-logo-navbar.png pulled from the live site (digitalbulldogs.com/assets/db-logo-QkhBqHd7.png). GitHub URL added. Logo size set to h-8/w-auto. Visual confirmed matching the live site.</td></tr>
-            <tr><td><strong>v3.1</strong></td><td>April 6, 2026, 5:15 PM ET</td><td>Added the Navbar Component spec: white background always, color logo default, nav shadow / border, sticky positioning. Updated the Logo section: db-logo-primary.png is the default in all contexts; the white logo only on dark backgrounds. Added the explicit rule: the navbar is never navy.</td></tr>
-            <tr><td><strong>v3.0</strong></td><td>April 6, 2026, 4:53 PM ET</td><td>Added GitHub CDN asset URLs. All logo PNGs, favicons, font, and print files now hosted at github.com/DigitalBulldogs/db-assets (public, branch: master). The Asset Locations section replaced with a full raw URL table per variant.</td></tr>
-            <tr><td><strong>v2.0</strong></td><td>April 6, 2026, 3:37 PM ET</td><td>Full replacement using the Lovable export. All color tokens corrected to exact HSL values. Typography corrected (Inter throughout; HeadlineNEWS = logo only). 15+ new sections added: gradients, shadows, glassmorphism, button specs, animation, spacing, responsive, icons, page structure, stats, tech stack.</td></tr>
-            <tr><td><strong>v1.0</strong></td><td>April 6, 2026, 3:20 PM ET</td><td>Initial build from a website screenshot and PDF. Colors approximate, HeadlineNEWS incorrectly listed as the heading font.</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <!-- ============ FOOTER ============ -->
@@ -1415,7 +1408,7 @@ pdf.save(getFilename());</code></pre>
   <div class="wrap f-inner">
     <img src="https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-white.png" alt="Digital Bulldogs">
     <div class="f-meta">
-      Digital Bulldogs Brand Guidelines &middot; v4.8 &middot; June 26, 2026<br>
+      Digital Bulldogs Brand Guidelines &middot; v5.6 &middot; November 23, 2026<br>
       <a href="https://www.digitalbulldogs.com" target="_blank" rel="noopener">digitalbulldogs.com</a>
     </div>
   </div>

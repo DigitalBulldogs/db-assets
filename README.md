@@ -1,4 +1,4 @@
-# Digital Bulldogs — Brand Assets
+# Digital Bulldogs: Brand Assets
 
 Logos, favicons, fonts, and the full brand guidelines for Digital Bulldogs.
 This is the single home for everything needed to build on-brand.
@@ -17,13 +17,14 @@ Also available as a [PDF](brand-guidelines/DB_Brand_Guidelines.pdf).
 | `logo/png/` | Primary, white, circle icon, navbar, and legacy horizontal logos |
 | `logo/favicons/` | Full favicon + app-icon set + manifest |
 | `logo/print/` | Print / embroidery logo (PDF) |
-| `fonts/` | HeadlineNEWS display font — **logo / wordmark only, never UI** |
+| `fonts/` | HeadlineNEWS display font: **logo / wordmark only, never UI** |
+| `fonts/league-spartan/` | League Spartan (variable TTF + `OFL.txt` license): **secondary / tagline font for print collateral, never UI** |
 
 ### Direct file access
 
 **Base raw URL:** `https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/`
 
-Example — primary logo:
+Example, primary logo:
 `https://raw.githubusercontent.com/DigitalBulldogs/db-assets/master/logo/png/db-logo-primary.png`
 
 The full URL list for every asset is in the **Voice, Stats & Assets** section of the [brand guidelines](https://digitalbulldogs.github.io/db-assets/brand-guidelines/).
